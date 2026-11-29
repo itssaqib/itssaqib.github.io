@@ -1,0 +1,667 @@
+{
+  "home": {
+    "affiliations": [
+      {
+        "name": "KDI School",
+        "url": "https://www.kdischool.ac.kr/board.es?mid=a10201020200&bid=0022&act=view&list_no=17616&nPage=2"
+      },
+      {
+        "name": "World Bank",
+        "url": "https://impactai.worldbank.org/team"
+      },
+      {
+        "name": "I4Replication",
+        "url": "https://i4replication.org/"
+      }
+    ],
+    "shortBio": "I am a job market candidate with a PhD in Public Policy from the KDI School of Public Policy and Management. I work as a Development Policy Expert (STC) at ImpactAI, the World Bank and Research Fellow at Institute for Replication (I4R). My research interests include the political economy of conflict, development, and state capacity building.\n\nIn my *jmp*, I show that property-rights reforms can reshape institutions far beyond their administrative mandate. I exploit the staggered introduction of land-record digitization to trace its spillovers across rural institutions in Punjab, Pakistan. Drawing on 45,347 confidential anti-corruption incidents, administrative records on agricultural credit, court cases, and taxation, I show that digitization expands agricultural credit, raises corruption detection, improves land-case resolution, and activates rental markets. These gains do not stem from shifts in the landownership patterns. Rather, digitization renders land records public and transparent, breaking local officials’ exclusive control over them and reshaping how rural institutions function.",
+    "paperLink": {
+      "label": "Read Paper",
+      "url": "papers/paper_Digitization.pdf"
+    },
+    "extraBio": "My dissertation *\"Political Economy of Conflict and Development\"* focuses on the causes and consequences of terrorism. I evaluate the impact of the death of Osama bin Laden on terrorism, education, labor market and voting in Pakistan. One of the chapters is published in *Labour Economics* and can be found in the research tab.\n\nIn my role with ImpactAI, I work with a domain-specific metadata schema that automatically extracts, normalizes, and structures evidence from RCTs in development economics. The system then makes this critical research seamlessly queryable through an intuitive conversational interface.",
+    "photo": "photo/saqib_pic12.png"
+  },
+  "research": {
+    "papers": [
+      {
+        "category": "job",
+        "title": "Spillovers of Digitization",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "Property-rights reforms can reshape institutions far beyond their administrative mandate. I exploit the staggered introduction of land-record digitization to trace its spillovers across rural institutions in Punjab, Pakistan. Drawing on 45,347 confidential anti-corruption incidents, administrative records on agricultural credit, court cases, and taxation, I show that digitization expands agricultural credit, raises corruption detection, improves land-case resolution, and activates rental markets. These gains do not stem from shifts in the landownership patterns. Rather, digitization renders land records public and transparent, breaking local officials’ exclusive control over them and reshaping how rural institutions function.",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "./papers/paper_Digitization.pdf"
+          }
+        ]
+      },
+      {
+        "category": "published",
+        "title": "The Impact of Terrorism on Education: Evidence from the Death of Osama bin Laden in Pakistan",
+        "coauthors": "Chungeun Yoon",
+        "year": "2025",
+        "venue": "Labour Economics",
+        "venueUrl": "https://www.sciencedirect.com/science/article/pii/S0927537125001046",
+        "venueItalic": true,
+        "abstract": "This paper investigates the impact of terrorism on educational outcomes following the death of Osama bin Laden in Pakistan. The unexpected death of bin Laden, al-Qaeda’s founder and symbolic leader, triggered a significant escalation in retaliatory terrorist attacks. Terrorist groups perceived Pakistan as complicit in the U.S. operation, leading to increased attacks on government, military, and civilian targets, with assaults on educational institutions rising by 50 percent. This surge led to a significant decline in educational attainment, reducing average years of schooling by 0.52 years and lowering primary school completion rates by 5.9 percentage points, with a more pronounced impact on girls. Furthermore, academic performance declined, with math, English, and reading scores falling by approximately 0.1 standard deviations. These findings highlight that the elimination of a terrorist leader can incite retaliatory violence, significantly undermining the educational prospects of children, particularly girls.",
+        "links": [
+          {
+            "label": "Ungated Paper",
+            "url": "papers/pdf/ungated_terror_education.pdf"
+          }
+        ]
+      },
+      {
+        "category": "published",
+        "title": "Impact of Early Access to Land Record Information through Digitization: Evidence from Alternate Dispute Resolution Data in Punjab, Pakistan",
+        "coauthors": "Inayat Ullah",
+        "year": "2023",
+        "venue": "Land Use Policy",
+        "venueUrl": "https://www.sciencedirect.com/science/article/pii/S0264837723003836",
+        "venueItalic": true,
+        "abstract": "We leverage novel data extracted from weekly updated registers of Alternate Dispute Resolution (ADR) centres to examine the impact of early access to land record information through digitization on dispute resolution outcomes in the Punjab province of Pakistan. Employing a quasi-experimental design, we estimate the causal effect of early access to Punjab Land Record Management Information System (PLRMIS) on the registration and resolution process of land-related disputes. Our results reveal that ADR centres in districts with early treatment experience an average increase of approximately 50 cases compared to those in districts with late treatment. By utilizing generalized multi-level mixed effect and two-stage least square models, we find that early implementation of PLRMIS significantly increases successful mediation outcomes by 126 cases in the treatment region with no effect on mediation failure cases. These findings provide compelling evidence for the pivotal role of PLRMIS in facilitating effective alternate dispute resolution, indicating increased public utilization of the system. Our results underscore the effectiveness of digitization and e-governance systems in improving land administration, reducing information asymmetry, and expediting the dispute resolution process.",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "papers/pdf/pp_lup.pdf"
+          }
+        ]
+      },
+      {
+        "category": "published",
+        "title": "Review of The Quality of Life and Policy Issues Among the Middle East and North African Countries",
+        "coauthors": "Rida Ali Khan",
+        "year": "2019",
+        "venue": "Journal of Business Ethics",
+        "venueUrl": "https://link.springer.com/article/10.1007/s10551-019-04334-1",
+        "venueItalic": false,
+        "abstract": "This book addresses the key challenges and threats to the quality of life for the people who live in Middle East and North Africa. The ultimate focus of author is on both local/ internal and global/external factors and drives which can have significant impact on the quality of life in MENA. Furthermore, the book delineates details of quality of life, success, challenges and human development in MENA. The book represents 21 countries of MENA region but the main six countries on which all cross-cultural analysis was done are Egypt, Iran, Israel, Tunisia, Turkey, and the UAE. The book has also highlighted the demographic, geographic and political features of those countries. The ultimate indicators of quality of life were well-being, happiness, life satisfaction, tolerance, freedom of speech and political right. The author of the book El Syed Al Aswad is a well known academic researcher in the discipline of happiness, life issues and policy issues. He is currently working as a professor at UAE University. Furthermore, he has so many contributions in the field of happiness, life quality and social issues. Accordingly, his work has also significant importance in the relevant applicable discipline.",
+        "links": [
+          {
+            "label": "Review",
+            "url": "papers/pdf/other_jbe.pdf"
+          }
+        ]
+      },
+      {
+        "category": "published",
+        "title": "Book Review: The Quality of Life and Policy Issues among the Middle East and North African Countries",
+        "coauthors": "Rida Ali Khan",
+        "year": "2019",
+        "venue": "Applied Research in Quality of Life",
+        "venueUrl": "https://link.springer.com/article/10.1007/s11482-019-09767-4",
+        "venueItalic": false,
+        "abstract": "In this book theory of well-being is used in all scenarios and the most focused variable was the ultimate well-being, that generates occasions for well-being and happiness (Haybron and Tiberius 2015; Helliwell et al. 2016)) of people. Particularly this book is based on MENA – the Middle East and North Africa. MENA has gained significant importance by scholars and media at international level after the event of Sep 11, 2001, 2008’s financial crisis, spring of 2011 in Arab. Each event has highly effected the politics, societies and wellbeing of people.",
+        "links": [
+          {
+            "label": "Review",
+            "url": "papers/pdf/other_arql.pdf"
+          }
+        ]
+      },
+      {
+        "category": "published",
+        "title": "What are the Factors Making Pakistan’s Exports Stagnant?",
+        "coauthors": "Ghulam Mustafa",
+        "year": "2023",
+        "venue": "The Pakistan Development Review",
+        "venueUrl": "https://pide.org.pk/research/what-are-the-factors-making-pakistans-exports-stagnant-insight-from-literature-review-policy/",
+        "venueItalic": false,
+        "abstract": "Lowering exports is considered as one of the paramount reasons of widening trade deficit of Pakistan, which has become a long-standing challenge that country is facing since the beginning of the century. During the last two decades, the contribution of exports in GDP has been declined from 16 to 10 percent (World Bank, 2021). If we look at Pakistan’s share in global trade, it is dropped from 0.15 percent in 2005 to 0.12 percent in 2021. Export competitiveness of Pakistan is shrinking, while the competitors like Bangladesh, India, and Vietnam are experiencing expansion in export competitiveness. The stagnancy in Pakistan’s exports brings about a number of challenges like increasing current account deficit, burden of foreign debt, exchange rate, and other macroeconomic problems (Government of Pakistan, 2021-22; Defever, et al. 2020). Various reasons of declining export are suggested by the economists and researchers. To gather concrete evidence, a comprehensive desk review or literature review is required to unleash what factors are bringing down Pakistan’ exports. For that purpose, the underlying piece of research aims to weave up a review of existing literature on exports and unfolds the significant factors which influence exports.",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "papers/pdf/pp_pdr.pdf"
+          }
+        ]
+      },
+      {
+        "category": "published",
+        "title": "Sustainable Leadership Environment: An Empirical Study in Organizational Context",
+        "coauthors": "",
+        "year": "2023",
+        "venue": "NUST Journal of Social Sciences and Humanities",
+        "venueUrl": "https://njssh.nust.edu.pk/index.php/njssh/article/view/163",
+        "venueItalic": false,
+        "abstract": "Over the last three decades, the environment has become a hotly discussed topic all over the world. The United Nations has set up seventeen Sustainable Development Goals (SDGs) to achieve a standard of sustainable practices in the world including both developed and developing countries. Among these goals, the environment is regarded as a primary concern for all countries. The purpose of this research is to identify potential environmental indicators and challenges in organizational settings. This paper specifically investigates the impact of sustainable leadership on the environment, both directly and indirectly, through environmental practices and sustainable culture. Using a sample of 306 organizational personnel and Partial Least Square (PLS) Structural Equation Model (SEM), the results reveal that Sustainable Leadership (SL) have a significant impact on environmental sustainability. The results also indicate that Environmental Practices (EP) and Sustainable Culture (SC) influence Green Performance (GP). Findings of this study reinforce the organization’s concern for environmental sustainability and suggest how organizations and institutions can improve the environment through sustainable leadership. This is the first research to not only empirically study the interaction of SL and GP, but also to throw light on the existing literature by investigating the mediating function of environmental practices and sustainable culture and the underlying relationship.",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "papers/pdf/pp_njssh.pdf"
+          }
+        ]
+      },
+      {
+        "category": "review",
+        "title": "The Human Capital Consequences of an Earthquake",
+        "coauthors": "Rida Ali Khan",
+        "year": "",
+        "venue": "Journal of Human Capital, r&r",
+        "venueUrl": "",
+        "venueItalic": true,
+        "abstract": "This paper uses the 2005 Pakistan earthquake as a natural experiment and estimates its long-term effects on human capital development. Exposure to the earthquake was plausibly exogenous for individuals born after the disaster. We exploit variation across birth cohorts and districts affected by the earthquake. We find that cohorts exposed to the earthquake exhibit higher rates of disabilities, lower educational attainment, and worse labor market outcomes. We also find that migration prior to the earthquake mitigated its impact on disabilities. The effects are more pronounced for cognitive disabilities, girls, and individuals from low-education and low-income households. These findings highlight the importance of migration and targeted investments in affected cohorts to improve long-term human capital outcomes.",
+        "links": []
+      },
+      {
+        "category": "review",
+        "title": "How to Evaluate the Impact of E-Government Interventions?",
+        "coauthors": "Rida Ali Khan",
+        "year": "",
+        "venue": "Evaluation Review, r&r",
+        "venueUrl": "",
+        "venueItalic": true,
+        "abstract": "E-government interventions have become a central instrument of public-sector reform, yet evidence on whether they deliver their intended effects remains methodologically underexplored. This paper systematically reviews the methods used to evaluate the causal impact of e-government interventions and develops practical guidance for matching methods to evaluation settings. Following systematic-review protocols, I screened 980 unique records and synthesized 47 studies, of which 12 are empirical causal evaluations of e-government programs. I organize the evidence around the potential-outcomes framework and assess each major design — randomized controlled trials, instrumental variables, difference-in-differences and its extensions, regression discontinuity, synthetic control, and propensity score matching — against the identification challenges that are characteristic of e-government: large-scale and phased geographic roll-out, non-random program placement driven by administrative and political factors, reliance on administrative and transaction data, and interference between units. I find that the e-government evaluation still relies heavily on descriptive and design-weak approaches; that quasi-experimental designs are applied unevenly and often without adequate attention to identifying assumptions; and that randomized and discontinuity-based designs remain underused despite features of e-government roll-out that make them feasible. The paper contributes (i) a structured synthesis of how e-government impact has actually been evaluated, (ii) a comparative assessment that links identifying assumptions and data requirements to e-government settings, and (iii) a decision framework that maps the implementation characteristics of an intervention to appropriate evaluation designs. The framework is intended to help researchers and public managers commission and conduct more credible evaluations of digital government.",
+        "links": []
+      },
+      {
+        "category": "review",
+        "title": "Terrorism, Mental Health and Labor Market: Evidence from the 9/11 Attack",
+        "coauthors": "Chungeun Yoon",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "This paper examines the impact of exposure to terrorism on mental health and labor market outcomes in the United States, focusing on the unexpected 9/11 attack. Using data from the Global Terrorism Database and the Behavioral Risk Factor Surveillance System surveys, we find that exposure to terrorism is associated with diminished mental health, which in turn is associated with adverse labor market outcomes, including employment and income. However, we do not find any significant effects on physical health or overall health. Our findings show heterogeneous effects across gender, income, race, and ethnicity, with women and high-income individuals experiencing the most significant impacts. These results suggest the need for mental health interventions and economic support policies to mitigate the socioeconomic consequences of terrorism exposure.",
+        "links": []
+      },
+      {
+        "category": "review",
+        "title": "Terrorism, Migration, and Labor Markets in Pakistan",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "This paper examines the economic consequences of terrorism in Pakistan using the variation between successful and failed attacks. Successful attacks, compared with failed attacks, are associated with a 6.1 percentage-point lower employment rate and approximately 0.86% lower earnings. The effect operates through migration-induced worker sorting, as residents of more-exposed districts relocate toward safer ones and reallocate labor away from exposed areas. The effects are larger in districts with stronger support for Sharia governance, weaker democratic preferences, and more extreme ideological views, and are particularly pronounced for women, rural and lower-resource households, and populations with high media exposure.",
+        "links": []
+      },
+      {
+        "category": "review",
+        "title": "Dynamics of Backlash",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "Do counter-terrorism operations reduce political violence, or do they trigger strategic retaliation? Leveraging variation from the Red Mosque siege (2007), the killing of Osama bin Laden (2011), and Operation Zarb-e-Azb (2014), I find that the earlier shocks generated immediate increases in attacks, casualties, and violence against law enforcement in the affected region, consistent with strategic retaliation. By contrast, Operation Zarb-e-Azb reduced aggregate violence but shifted the composition of remaining attacks toward state targets and the use of higher-technology weapons, consistent with capacity-constrained adaptation. Mechanism analysis points to capacity disruption, target substitution, and weapon upgrading as the main channels. The results are robust to the inverse hyperbolic sine transformation and to the Callaway–Sant’Anna staggered adoption estimator. Overall, falling attack counts after military operations may conceal a qualitative escalation in the residual militant threat.",
+        "links": []
+      },
+      {
+        "category": "working",
+        "title": "Terrorism and Voting: Evidence from Death of Osama bin Laden",
+        "coauthors": "Chungeun Yoon & Inbok Rhee",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "This paper examines the political consequences of terrorism in Pakistan. We exploit the death of Osama bin Laden as an instrumental variable for terrorist attacks and use quasi-random variation between successful and failed attacks across regions. Using candidate- and constituency-level electoral data, we find that successful terrorist attacks significantly increase the vote share of left-wing populist and independent candidates, while reducing support for right-wing parties. These findings suggest how terrorism can reshape the political landscape by shifting voter preferences toward populist alternatives.",
+        "links": []
+      },
+      {
+        "category": "working",
+        "title": "The Impact of Terrorism on Perceptions of Income Inequality and Distributions",
+        "coauthors": "Chungeun Yoon & Inbok Rhee",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "This paper examines the long-term effect of terrorism on perceptions of income inequality and distributions in Pakistan. We exploit the variation in age and location for the intensity of terror. Using data from the World Values Survey, combined with geocoded information on terrorist attacks in Pakistan, we examine individuals' early childhood exposure to terrorism between ages 0 and 5, a critical period for cognitive and preference development. We find that higher exposure to violence in childhood increases perceived income inequality as a critical social problem. The findings are more pronounced for females, unemployed individuals, low-income groups, and the Pashtun ethnic. The mechanisms driving these results include trust in institutions, gender equality, freedom of speech, and perceptions of government responsibility. These findings suggest that experiencing violence during formative years increases concern about income inequality.",
+        "links": []
+      },
+      {
+        "category": "working",
+        "title": "Foreign Aid Cuts, Fertility, and Women’s Labor Supply: Evidence from the Mexico City Policy",
+        "coauthors": "Chungeun Yoon",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "This paper examines how politically driven foreign aid cuts affect women's fertility, labor market participation, and empowerment in developing countries. Using the 2017 Trump expansion of the Mexico City Policy as a quasi-natural experiment, we exploit within-country variation in U.S. health aid exposure across Pakistani administrative divisions in a difference-in-differences framework. We find that the policy increased the likelihood of a birth in the past two years by 2.5 percentage points and reduced labor force participation by 10 percentage points, with monthly income falling by roughly 34%. Women also lost household decision-making power over reproductive health. Effects concentrate among less-educated and rural women, suggesting the policy widened within-country inequality. Evidence on contraceptive sourcing points to disruption of NGO-linked distribution channels as the key mechanism. The findings highlight the broader socioeconomic costs of politically motivated aid restrictions.",
+        "links": []
+      },
+      {
+        "category": "wip",
+        "title": "Role of (Mis)Information in Sectarian Conflict: A Social Media Experiment",
+        "coauthors": "Rida Ali Khan & David Sungho Park",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "",
+        "links": []
+      },
+      {
+        "category": "wip",
+        "title": "Economics of Religion and Empires",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "",
+        "links": []
+      },
+      {
+        "category": "future",
+        "title": "Socioeconomic Consequences of KP-FATA Merger",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "",
+        "links": []
+      },
+      {
+        "category": "future",
+        "title": "Sectarian Conflict and its Role in Hiring Discrimination",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "",
+        "links": []
+      },
+      {
+        "category": "future",
+        "title": "Spillover of School Investment on Crime: Evidence from Close Bond Elections",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "",
+        "links": []
+      },
+      {
+        "category": "future",
+        "title": "Medicaid and Health",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "",
+        "links": []
+      },
+      {
+        "category": "future",
+        "title": "Media Channels of Vaccine Distrust",
+        "coauthors": "",
+        "year": "",
+        "venue": "",
+        "venueUrl": "",
+        "venueItalic": false,
+        "abstract": "",
+        "links": []
+      },
+      {
+        "category": "other",
+        "title": "What Are The Factors Making Pakistan’s Exports Stagnant? Insight From Literature Review",
+        "coauthors": "Ghulam Mustafa",
+        "year": "2023",
+        "venue": "PIDE Knowledge Brief",
+        "venueUrl": "https://pide.org.pk/research/what-are-the-factors-making-pakistans-exports-stagnant-insight-from-literature-review/",
+        "venueItalic": false,
+        "abstract": "Lowering exports is considered as one of the paramount reasons of widening trade deficit of Pakistan, which has become a long-standing challenge that country is facing since the beginning of the century. During the last two decades, the contribution of exports in GDP has been declined from 16 to 10% (World Bank, 2021). If we look at Pakistan’s share in global trade, it is dropped from 0.15% in 2005 to 0.12% in 2021. Export competitiveness of Pakistan is shrinking, while the competitors like Bangladesh, India, and Vietnam are experiencing expansion in export competitiveness. The stagnancy in Pakistan’s exports brings about a number of challenges like increasing current account deficit, burden of foreign debt, exchange rate, and other macroeconomic problems (Government of Pakistan, 2021-22; Defever et al., 2020). Various reasons of declining export are suggested by the economists and researchers. To gather concrete evidence, a comprehensive desk review or literature review is required to unleash what factors are bringing down Pakistan’ exports. For that purpose, the underlying piece of research aims to weave up a review of existing literature on exports and unfolds the significant factors which influence exports.",
+        "links": [
+          {
+            "label": "Brief",
+            "url": "papers/pdf/other_pide_brief.pdf"
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "hidden": false,
+        "id": "job",
+        "title": "Job Market Paper",
+        "short": "Job Market Paper",
+        "style": "full"
+      },
+      {
+        "hidden": false,
+        "id": "published",
+        "title": "Publications",
+        "short": "Publications",
+        "style": "full"
+      },
+      {
+        "hidden": false,
+        "id": "review",
+        "title": "Under Review or R&R",
+        "short": "Under Review",
+        "style": "full"
+      },
+      {
+        "hidden": false,
+        "id": "working",
+        "title": "Working Papers",
+        "short": "Working Papers",
+        "style": "full"
+      },
+      {
+        "hidden": false,
+        "id": "wip",
+        "title": "Work in Progress",
+        "short": "Work in Progress",
+        "style": "compact"
+      },
+      {
+        "hidden": false,
+        "id": "future",
+        "title": "Future Projects",
+        "short": "Future Projects",
+        "style": "compact"
+      },
+      {
+        "hidden": false,
+        "id": "other",
+        "title": "Other Publications",
+        "short": "Other",
+        "style": "full"
+      }
+    ],
+    "intro": "Political economy of conflict, development, and state capacity, with a focus on Pakistan.",
+    "links": [
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=ISLPJjgAAAAJ&hl=en"
+      },
+      {
+        "label": "CV",
+        "url": "cv/saqib_cv.pdf"
+      }
+    ]
+  },
+  "teaching": {
+    "sections": [
+      {
+        "id": "instructor",
+        "title": "Instructor",
+        "hidden": false,
+        "items": [
+          {
+            "date": "2025",
+            "title": "Advanced Training in Economic Studies and Policy Practice for Kurdish Experts",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "2025",
+            "title": "Capacity Building Program for Royal Academy of Cambodia (RAC)",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "2023-Current",
+            "title": "Stata Workshops Instructor & Consultant",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Fall 2022",
+            "title": "Essential Skills for Research",
+            "institution": "Pakistan Institute of Development Economics — Pakistan"
+          }
+        ]
+      },
+      {
+        "id": "teaching_assistant",
+        "title": "Teaching Assistant",
+        "hidden": false,
+        "items": [
+          {
+            "date": "Fall 2026",
+            "title": "Development Economics: Field Experiment, PhD",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Fall 2026",
+            "title": "Development Economics: Labor and Development, PhD",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Fall 2025",
+            "title": "Applied Microeconometrics, PhD",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Fall 2025",
+            "title": "Advance Impact Evaluation Methods, PhD",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Summer 2025",
+            "title": "Impact Evaluation Methods, Master",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Fall 2024",
+            "title": "Development Economics: Labor and Development, PhD",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Fall 2024",
+            "title": "Advance Impact Evaluation Methods, PhD",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          },
+          {
+            "date": "Spring 2024",
+            "title": "Quantitative Methods, Master",
+            "institution": "KDI School of Public Policy and Management — South Korea"
+          }
+        ]
+      }
+    ],
+    "intro": "Econometrics, impact evaluation, and research skills for graduate students and policy professionals."
+  },
+  "resources": {
+    "intro": "Tools and references I find useful for economics research.",
+    "groups": [
+      {
+        "name": "Information",
+        "items": [
+          {
+            "title": "Economics of Crime Research",
+            "by": "Jennifer Doleac",
+            "url": "https://docs.google.com/spreadsheets/d/1zyRB708QpsxG_8vNCRl7gv5FyrPE81w3mF_kMVJlHbY/edit?usp=sharing"
+          },
+          {
+            "title": "Economics Conferences",
+            "by": "Anne M. Burton & Barton Willage",
+            "url": "https://docs.google.com/spreadsheets/d/1OjCncG_88aasdZtdekfCfOxANuyNFYG0Vhu7hB_3vbk/edit?gid=1917127099#gid=1917127099"
+          },
+          {
+            "title": "Economics Journals for Short Papers",
+            "by": "David K. Evans",
+            "url": "https://docs.google.com/spreadsheets/d/19eOOIIIRitfCOcsFbGHQseiVSg35sNyxATCIcE-G5h0/edit?gid=0#gid=0"
+          },
+          {
+            "title": "Grants for Graduate Students",
+            "by": "Yuki Takahashi",
+            "url": "https://docs.google.com/spreadsheets/d/17UlG3Er7MD1EajGIyiiI-adCw77RfWTkFeU9kpp2-zI/edit?gid=0#gid=0"
+          }
+        ]
+      },
+      {
+        "name": "LaTeX",
+        "items": [
+          {
+            "title": "Stata to LaTeX",
+            "by": "Asjad Naqvi",
+            "url": "https://medium.com/the-stata-guide/the-stata-to-latex-guide-6e7ed5622856"
+          },
+          {
+            "title": "LaTeX Tables Generator",
+            "by": "TablesGenerator",
+            "url": "https://www.tablesgenerator.com/latex_tables"
+          },
+          {
+            "title": "LaTeX Cheat Sheet",
+            "by": "William Chen",
+            "url": "https://wch.github.io/latexsheet/latexsheet.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Stata & Graphs",
+        "items": [
+          {
+            "title": "Stata Visual Library",
+            "by": "World Bank",
+            "url": "https://worldbank.github.io/stata-visual-library/"
+          },
+          {
+            "title": "Stata Graphs",
+            "by": "Asjad Naqvi",
+            "url": "https://asjadnaqvi.github.io/stata-portfolio/"
+          },
+          {
+            "title": "ChiPlot",
+            "by": "ChiPlot Team",
+            "url": "https://www.chiplot.online/index.html"
+          },
+          {
+            "title": "Data to Viz",
+            "by": "Yan Holtz & Conor Healy",
+            "url": "https://www.data-to-viz.com/#explore"
+          },
+          {
+            "title": "Visualization for Sciences",
+            "by": "OriginLab Corporation",
+            "url": "https://www.originlab.com/"
+          }
+        ]
+      }
+    ]
+  },
+  "fieldwork": {
+    "photos": [
+      {
+        "image": "images/afghan_refugee1.jpg",
+        "title": "Afghan Refugees",
+        "description": "Refugee Camps",
+        "alt": "Afghan refugees in Pakistan"
+      },
+      {
+        "image": "images/afghan_refugee2.jpg",
+        "title": "Afghan Refugees",
+        "description": "Refugee Camps",
+        "alt": "Afghan refugees in Pakistan"
+      },
+      {
+        "image": "images/afghan_refugee3.jpg",
+        "title": "Afghan Refugees",
+        "description": "Refugee Camps",
+        "alt": "Afghan refugees in Pakistan"
+      },
+      {
+        "image": "images/afghan_refugee4.jpg",
+        "title": "Afghan Refugees",
+        "description": "Refugee Camps",
+        "alt": "Afghan refugees in Pakistan"
+      },
+      {
+        "image": "images/afghan_refugee5.jpg",
+        "title": "Afghan Refugees",
+        "description": "Refugee Camps",
+        "alt": "Afghan refugees in Pakistan"
+      },
+      {
+        "image": "images/lrmis1.jpeg",
+        "title": "LRMIS",
+        "description": "Land Record Data Collection",
+        "alt": "Land record data collection (LRMIS)"
+      },
+      {
+        "image": "images/lrmis2.jpeg",
+        "title": "LRMIS",
+        "description": "Land Record Data Collection",
+        "alt": "Land record data collection (LRMIS)"
+      }
+    ]
+  },
+  "impactai": {
+    "tagline": "Bringing Evidence to Scale",
+    "video": "https://storage.googleapis.com/impactai-website-production/impact-ai-video.mp4",
+    "buttons": [
+      {
+        "label": "ImpactAI",
+        "url": "https://impactai.worldbank.org/"
+      },
+      {
+        "label": "Request Demo",
+        "url": "https://impactai.worldbank.org/requestaccess"
+      }
+    ],
+    "heading": "Why ImpactAI?",
+    "text": "Many policy interventions address development challenges – the key is knowing which ones deliver the greatest impact. Causal research studies aim to identify these best bets, but finding, standardizing, and comparing evidence is a complex, time-intensive task. ImpactAI is your specialized research assistant that transforms how you discover, quantitatively compare, and act on the world's highest-quality causal evidence.",
+    "stats": [
+      {
+        "value": "7,700+",
+        "label": "RCTs"
+      },
+      {
+        "value": "74,000+",
+        "label": "Impact Estimates"
+      },
+      {
+        "value": "150+",
+        "label": "Countries"
+      }
+    ]
+  },
+  "version": 2,
+  "site": {
+    "nav": [
+      {
+        "label": "Home",
+        "file": "index.html",
+        "builtin": true,
+        "hidden": false
+      },
+      {
+        "label": "Bio",
+        "file": "bio.html",
+        "builtin": true,
+        "hidden": false
+      },
+      {
+        "label": "Research",
+        "file": "research.html",
+        "builtin": true,
+        "hidden": false
+      },
+      {
+        "label": "Teaching",
+        "file": "teaching.html",
+        "builtin": true,
+        "hidden": false
+      },
+      {
+        "label": "Resources",
+        "file": "resources.html",
+        "builtin": true,
+        "hidden": false
+      },
+      {
+        "label": "ImpactAI",
+        "file": "impactai.html",
+        "builtin": true,
+        "hidden": false
+      },
+      {
+        "label": "Fieldwork",
+        "file": "field.html",
+        "builtin": true,
+        "hidden": false
+      }
+    ]
+  },
+  "pages": []
+}

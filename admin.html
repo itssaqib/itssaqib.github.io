@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Website Editor | Saqib</title>
+  <link rel="icon" type="image/png" href="photo/icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200..700;1,200..700&display=swap" rel="stylesheet">
+  <link href="admin/admin.css" rel="stylesheet">
+</head>
+<body>
+
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">Saqib Hussain <span>Website editor</span></div>
+      <div class="top-actions">
+        <a href="index.html" target="_blank" rel="noopener">View website ↗</a>
+        <button type="button" id="logoutBtn" class="link-btn" hidden>Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Login ===== -->
+  <main id="login" class="login" hidden>
+    <h1>Sign in</h1>
+    <p class="muted">Paste your GitHub access token. It stays in this browser only and is used to save changes to your website repository.</p>
+
+    <label class="field">
+      <span>GitHub token</span>
+      <input id="tokenInput" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+    </label>
+    <label class="check">
+      <input id="rememberInput" type="checkbox" checked>
+      <span>Remember on this device</span>
+    </label>
+    <button type="button" id="loginBtn" class="btn primary">Sign in</button>
+    <p id="loginError" class="error" hidden></p>
+
+    <details class="help">
+      <summary>How do I get a token? (one time, 2 minutes)</summary>
+      <ol>
+        <li>Open <a id="tokenLink" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a> (sign in to GitHub if asked).</li>
+        <li><b>Token name:</b> Website editor. <b>Expiration:</b> choose 1 year (or what you like).</li>
+        <li><b>Repository access:</b> “Only select repositories” → pick <code id="repoName">itssaqib/itssaqib.github.io</code>.</li>
+        <li><b>Permissions → Repository permissions → Contents:</b> “Read and write”. Nothing else is needed.</li>
+        <li>Click <b>Generate token</b>, copy it, and paste it above.</li>
+      </ol>
+      <p class="muted">Treat the token like a password: anyone who has it can change your website.</p>
+    </details>
+  </main>
+
+  <!-- ===== Editor ===== -->
+  <div id="app" hidden>
+    <nav class="tabs" id="tabs" aria-label="Pages"></nav>
+    <main id="panel" class="panel"></main>
+
+    <div class="publishbar" id="publishbar">
+      <div class="publishbar-inner">
+        <span id="changeStatus" class="status">No changes</span>
+        <div class="publish-actions">
+          <button type="button" id="discardBtn" class="btn" disabled>Discard changes</button>
+          <button type="button" id="publishBtn" class="btn primary" disabled>Publish to website</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="loading" class="loading">Loading…</div>
+
+  <!-- Confirm dialog -->
+  <dialog id="dialog" class="dialog">
+    <form method="dialog">
+      <h2 id="dialogTitle"></h2>
+      <div id="dialogBody"></div>
+      <div class="dialog-actions">
+        <!-- OK first in the HTML so Enter in a text box means OK; shown on the right by CSS -->
+        <button value="ok" class="btn primary" id="dialogOk">OK</button>
+        <button value="cancel" class="btn" id="dialogCancel" autofocus>Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="admin/render.js"></script>
+  <script src="admin/blocks-ui.js"></script>
+  <script src="admin/admin.js"></script>
+</body>
+</html>
